@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — RoamLedger</title>
+  <style>
+    :root { color-scheme: light dark; --bg:#f5f5f7; --card:#ffffff; --text:#1d1d1f; --muted:#515154; --accent:#0066ff; --border:rgba(0,0,0,.08); }
+    @media (prefers-color-scheme: dark) { :root { --bg:#000000; --card:#1c1c1e; --text:#f5f5f7; --muted:#a1a1a6; --accent:#3b82ff; --border:rgba(255,255,255,.12); } }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    main { max-width:780px; margin:0 auto; padding:40px 20px 72px; }
+    nav { margin-bottom:24px; font-size:14px; }
+    nav a { color:var(--accent); text-decoration:none; margin-right:16px; font-weight:600; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:26px 28px; margin-bottom:16px; }
+    h1 { font-size:30px; letter-spacing:-0.02em; margin:0 0 6px; }
+    h2 { font-size:18px; margin:0 0 10px; }
+    p { margin:0 0 12px; color:var(--muted); }
+    p:last-child { margin-bottom:0; }
+    .meta { font-size:13px; color:var(--muted); margin-bottom:24px; }
+    footer { margin-top:28px; font-size:13px; color:var(--muted); }
+    a { color:var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="./index.html">RoamLedger</a>
+      <a href="./support.html">Support</a>
+    </nav>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective Date: December 30, 2026 · Developer: Tianyi Zou (ZLX2 Labs) · Contact: <a href="mailto:support@zlx2.com">support@zlx2.com</a></p>
+
+    <div class="card">
+      <h2>1. On-Device Local Journal</h2>
+      <p>RoamLedger is designed to keep your travel records private on your device. Trips, revisions, visit suggestions, trackers, visas, permits, and archived attachments are stored locally inside the app’s private storage on your iPhone. Standard Apple device backups (such as iCloud or encrypted computer backups) may include this local app data according to your iOS settings.</p>
+      <p>RoamLedger requires no account registration and contains no advertising, analytics SDK, crash-reporting tracker, or developer-operated cloud synchronization.</p>
+    </div>
+
+    <div class="card">
+      <h2>2. Automatic Signed Rule Checks</h2>
+      <p>By default, RoamLedger checks once per day for updates to a public, cryptographically signed rules file hosted on GitHub (<code>zlx2/roamledger-rules</code>). This check sends only a standard HTTPS request; GitHub receives standard network request metadata including your IP address. No trips, dates, locations, photos, or attachments are ever transmitted. You can disable automatic rule checks at any time in <strong>Settings &rarr; Rule updates</strong>.</p>
+    </div>
+
+    <div class="card">
+      <h2>3. Optional Permissions &amp; On-Device Processing</h2>
+      <p><strong>Location:</strong> Used strictly on device to suggest the country or state of your current or background visits. Suggestions are never recorded into your journal until you explicitly review and confirm them.</p>
+      <p><strong>Photos:</strong> Photo history review reads timestamps and location metadata from photos you allow iOS to share, strictly on device, to suggest trips you may have missed.</p>
+      <p><strong>Tickets, Barcodes &amp; Map Timeline Imports:</strong> Text recognition, barcode scanning, and Google/Map Timeline imports run locally on device. Raw coordinates, street addresses, and path samples remain in your original import file.</p>
+      <p><strong>Face ID / Device Lock:</strong> Authentication is handled entirely by iOS. Lock-screen reminders display generic text only. You may change or revoke permissions at any time in iOS Settings.</p>
+    </div>
+
+    <div class="card">
+      <h2>4. Exports, Backups &amp; Purchases</h2>
+      <p>You control where exported files go. Encrypted backups (<code>.roamledger</code> / <code>.roamfamily</code>) require your recovery key and cannot be decrypted by the developer. Exported PDF statements, ICS calendars, CSV/JSON files, and ZIP record packages are readable in plain form.</p>
+      <p>Opening official government source links navigates to external websites governed by their own privacy policies. In-app purchases, subscriptions, renewals, and refunds are processed exclusively by Apple; RoamLedger reads only Apple-verified entitlements on your device.</p>
+    </div>
+
+    <div class="card">
+      <h2>5. Data Controls &amp; Deletion</h2>
+      <p>You can delete individual trips, attachments, or local restore points inside the app at any time, or permanently erase an entire traveler journal under <strong>Settings &rarr; Data &amp; backup</strong>. Deleting the app removes all local app data from your device.</p>
+    </div>
+
+    <div class="card">
+      <h2>6. 隐私政策摘要（简体中文）</h2>
+      <p>RoamLedger 采用纯本机优先架构：您的行程、签证、凭证、修订历史与恢复点均保存在本机应用目录中，无需注册账号，未接入任何广告、统计分析 SDK 或开发者云端同步。位置、相册、票据 OCR 与时间轴导入均在设备本地处理。应用默认每日向 GitHub 公开规则库检查一次签名规则更新（仅标准网络请求，不上传任何个人行程或附件），您可随时在「设置 &rarr; 规则更新与版本」中关闭。内购与订阅完全由 Apple 处理。如需协助请联系 <a href="mailto:support@zlx2.com">support@zlx2.com</a>。</p>
+    </div>
+
+    <footer>© 2026 Tianyi Zou · ZLX2 Labs</footer>
+  </main>
+</body>
+</html>
